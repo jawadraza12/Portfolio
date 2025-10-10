@@ -47,14 +47,14 @@ const experience = {
   description: "",
   items: [
     {
-      company: "Seebiz Pvt Ltd",
-      position: "Trainee Software Engineer",
-      duration: "Jan, 2024 - Present",
+      company: "Sal Limo Service",
+      position: "Taxi Dispatch Service",
+      duration: "April, 2024 - Present",
     },
     {
-      company: "Corvit System",
-      position: "Trainee Software Engineer",
-      duration: "Jun, 2023 - Dec, 2023",
+      company: "Tana Bana Fabrics",
+      position: "Social Media Manager",
+      duration: "February, 2022 - Octuber, 2025",
     },
   ]
 };
@@ -65,14 +65,9 @@ const education = {
   description: "",
   items: [
     {
-      insitution: "University of Center Punjab",
-      degree: "BS Computer Science",
-      duration: "2018-2022",
-    },
-    {
-      insitution: "Goverment College of Technology",
-      degree: "DAE Mechanical Engineering Technology",
-      duration: "2014-2017",
+      insitution: "University of Engineering and Technology",
+      degree: "BS Information Technology",
+      duration: "2021-2022",
     },
   ]
 };
